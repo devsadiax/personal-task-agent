@@ -1,0 +1,13 @@
+22:01:08  GOAL    Research the James Webb telescope, save the notes to webb.md, then email a summary to me@example.com
+22:01:08  --- turn 1 / 8 ---
+22:01:10  CALL    research({'topic': 'James Webb telescope'})
+22:01:18  RESULT  - **Mission name:** James Webb Space Telescope (JWST)  
+- **Operator:** NASA, with contributions from ESA and CSA.  
+- **Launch:** 25 December 2021, Ariane 5 rocket, Centre Spatial Guyanais, Kourou, F
+22:01:18  --- turn 2 / 8 ---
+22:01:59  CALL    save_note({'content': '- **Mission name:** James Webb Space Telescope (JWST)\n- **Operator:** NASA, ESA, CSA\n- **Launch:** 25\u202fDecember\u202f2021 on Ariane\u202f5 from Kourou, French\u202fGuiana\n- **Orbit:** Halo orbit around Sun‑Earth L2 (~1.5\u202fmillion\u202fkm from Earth)\n- **Primary mirror:** 6.5\u202fm segmented (18 beryllium hexagons), ~25\u202fm² collecting area (≈2.5× Hubble)\n- **Sunshield:** Five‑layer, 22\u202fm\u202f×\u202f12\u202fm, passive cooling to ≈40\u202fK for infrared work\n- **Instruments (4):**\n  - NIRCam (0.6–5\u202fµm imaging, coronagraphy)\n  - NIRSpec (0.6–5\u202fµm multi‑object & IFU spectroscopy)\n  - MIRI (5–28\u202fµm imaging & spectroscopy, includes coronagraph)\n  - FGS‑NIRISS (0.8–5\u202fµm fine guidance, slitless spectroscopy)\n- **Key scientific goals:**\n  1. Detect/characterize first galaxies & stars (Cosmic Dawn)\n  2. Study galaxy formation/evolution over cosmic time\n  3. Observe star & planet formation in dusty regions\n  4. Characterize exoplanet atmospheres, search for biosignatures\n- **First light & commissioning:** Completed by 30\u202fJan\u202f2022; first images released 11\u202fJuly\u202f2022 (SMACS\u202f0723 deep field)\n- **Operational lifetime:** ≥10\u202fyears (propellant & MIRI cryocooler limits)\n- **Data access:** Public archive (MAST) after typical 12‑month proprietary period\n- **Notable achievements (to 2026):**\n  * Direct imaging of protoplanetary disks with sub‑AU resolution\n  * Spectroscopic detection of water, CO₂, and possible phosphine in exoplanet atmospheres\n  * Discovery of galaxies at redshift z\u202f>\u202f13, probing reionization epoch\n- **Budget:** ~US\u202f$10\u202fbillion (development, launch, 10‑year ops)\n- **Comparison to Hubble:** Infrared‑focused (0.6–28\u202fµm vs. 0.1–2.5\u202fµm), larger aperture, cooler, ≈10–100× deeper sensitivity', 'filename': 'webb.md'})
+22:01:59  RESULT  Saved 1665 characters to notes\webb.md
+22:01:59  --- turn 3 / 8 ---
+22:02:01  DENIED  send_email  (human said no)
+22:02:01  --- turn 4 / 8 ---
+22:02:10  DONE

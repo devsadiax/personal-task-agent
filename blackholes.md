@@ -1,0 +1,35 @@
+- **Definition**: Region of spacetime where gravity is so strong that nothing, not even light, can escape; bounded by an event horizon.
+- **Event Horizon**: Surface of no return; radius given by Schwarzschild radius $r_s = 2GM/c^2$ for non‑rotating black holes.
+- **Singularity**: Central point (or ring for rotating holes) of infinite curvature where classical general relativity breaks down.
+- **Types**:
+  - *Stellar‑mass*: 3–100 M☉, formed from core‑collapse supernovae.
+  - *Intermediate‑mass*: 10³–10⁵ M☉, possibly formed by runaway stellar collisions or direct collapse of massive gas clouds.
+  - *Supermassive*: 10⁶–10¹⁰ M☉, reside in galactic nuclei; growth via accretion and mergers.
+  - *Primordial*: Hypothetical ≤10⁵ M☉, formed from density fluctuations in the early universe.
+- **Spin (a*)**: Dimensionless angular momentum; 0 ≤ a* ≤ 1. High spin reduces the innermost stable circular orbit (ISCO) and boosts jet power.
+- **Charge**: Astrophysical black holes are effectively neutral; any net charge quickly neutralized by surrounding plasma.
+- **Hawking Radiation**: Quantum effect causing black holes to emit thermal particles; temperature $T = \hbar c^3 / (8\pi GMk_B)$. Significant only for very low‑mass (≲10¹⁵ g) black holes.
+- **Accretion Disks**: Hot, luminous disks of inflowing matter; emit across electromagnetic spectrum, especially X‑rays.
+- **Relativistic Jets**: Collimated outflows launched near the poles; powered by magnetic fields threading the rotating black hole (Blandford‑Znajek mechanism).
+- **Observational Evidence**:
+  - *Stellar dynamics*: Orbital motions of stars near Sgr A* (Milky Way) imply a ∼4 × 10⁶ M☉ compact mass.
+  - *X‑ray binaries*: Mass functions exceeding neutron‑star limits indicate stellar‑mass black holes.
+  - *Gravitational waves*: LIGO/Virgo/KAGRA detections of binary black hole mergers (e.g., GW150914).
+  - *Event Horizon Telescope*: Imaging of M87* shadow consistent with GR predictions.
+- **Detection Techniques**:
+  - *Doppler shifts* in companion star spectra (mass function).
+  - *X‑ray timing* (quasi‑periodic oscillations, iron Kα line profiles).
+  - *Gravitational wave interferometry* for inspiral/merger signals.
+  - *Very‑long‑baseline interferometry* for horizon‑scale imaging.
+- **Key Equations**:
+  - Schwarzschild metric (non‑rotating): $ds^2 = -(1-r_s/r)c^2dt^2 + (1-r_s/r)^{-1}dr^2 + r^2d\Omega^2$.
+  - Kerr metric (rotating): includes spin parameter a; governs frame‑dragging and ISCO radius.
+- **Astrophysical Role**:
+  - Regulate galaxy evolution via feedback (AGN winds/jets).
+  - Seed formation for supermassive black holes (direct collapse, Pop‑III remnants).
+  - Laboratories for strong‑field gravity and tests of General Relativity.
+- **Open Questions**:
+  - Mechanisms of supermassive black hole seed formation.
+  - Nature of the singularity and quantum gravity resolution.
+  - Precise spin distribution across mass scales.
+  - Existence and detectability of primordial black holes as dark‑matter candidates.

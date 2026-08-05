@@ -1,0 +1,13 @@
+- Mission Overview: Launched Dec 25 2021; infrared observatory (0.6–28 µm). 
+- Primary Goals: First galaxies, exoplanet atmospheres, star/planet formation, solar system chemistry. 
+- Instruments: NIRCam, NIRSpec, MIRI, FGS‑NIRISS. 
+- Primary Mirror: 6.5 m, 18 beryllium segments, active alignment. 
+- Sunshield: Five‑layer Kapton, keeps instruments <50 K; MIRI cooled to ~7 K. 
+- Orbit: Halo around Sun‑Earth L2 (~1.5 Mkm). 
+- Deployment: 25‑day automated unfolding and phasing. 
+- Performance (2026): Galaxies at z>13, >30 exoplanet atmospheres characterized, protoplanetary disk imaging, solar‑system spectra (Titan, Europa). 
+- Data: Public after 12 mo via MAST. 
+- Partners: NASA (lead), ESA (launch, MIRI), CSA (FGS‑NIRISS, NIRSpec detectors). 
+- Future: Cycle 2/3 deep surveys, exoplanet mapping, transients. 
+- Challenges: Wavefront stability, sunshield micrometeoroids, MIRI cryocooler reliability. 
+- Impact: Transformative IR capabilities, groundwork for LUVOIR, Habitable‑Worlds Observatory.
